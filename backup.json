@@ -1,0 +1,19 @@
+{
+  "most_repeated_topics": [
+    { "topic": "Networking", "count": 5 },
+    { "topic": "Architecture", "count": 4 }
+  ],
+  "important_questions": [
+    "Explain OSI model with diagram",
+    "Compare TCP and UDP"
+  ],
+  "predicted_questions": [
+    "Design IoT system for smart home",
+    "Explain data analytics pipeline"
+  ],
+  "study_focus": [
+    "Focus on Networking",
+    "Practice diagrams",
+    "Revise definitions"
+  ]
+}
